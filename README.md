@@ -1,11 +1,11 @@
 <h1 align="center">Hi, I'm Zubair Rafi</h1>
-<h3 align="center">Python Developer | Computer Science Student at UET</h3>
+<h3 align="center">Python Developer at BetaSync | Computer Science Student at UET</h3>
 
 ---
 
 ## About Me
 - Computer Science student at UET  
-- Focused on Python development and problem solving  
+- Focused on Python development, AI Engineering and problem solving  
 - Interested in software development, system design and backend engineering  
 - Building practical systems and academic projects to strengthen core concepts  
 
@@ -13,10 +13,10 @@
 
 ## Tech Stack
 - Languages: Python, C++, C#, SQL  
-- Core Concepts: Object-Oriented Programming, Data Structures, Algorithms  
+- Core Concepts: Object-Oriented Programming, Data Structures, Algorithms, Artificial Intelligence  
 - Architecture: 3-Tier Architecture, MVVM  
 - Databases: MySQL, SQL Server  
-- Tools: Git, Visual Studio, VS Code  
+- Tools: Git, Visual Studio, VS Code , Swagger , Redis 
 
 ---
 
@@ -31,7 +31,8 @@
 ## Current Focus
 - Improving Python development skills  
 - Strengthening problem solving and algorithms  
-- Exploring backend development and scalable systems  
+- Exploring backend development and scalable systems
+- Exploring AI Engineering  
 
 ---
 
