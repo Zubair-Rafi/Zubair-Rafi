@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=60&duration=4000&pause=1000&color=321E48&center=true&vCenter=true&width=900&height=120&lines=ZUBAIR+RAFI" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=60&duration=4000&pause=4000&color=D90000&center=true&vCenter=true&width=900&height=120&lines=ZUBAIR+RAFI" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=50&duration=2000&pause=1200&color=FF71CE&center=true&vCenter=true&width=1400&height=70&lines=Python+Developer+%40+BetaSync;CS+Undergrad+%40+UET+Lahore;Exploring+AI+Engineering;Backend+%2B+Systems+Design" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=50&duration=3000&pause=2000&color=E4B028&center=true&vCenter=true&width=1400&height=70&lines=Python+Developer+%40+BetaSync;CS+Undergrad+%40+UET+Lahore;Exploring+AI+Engineering;Backend+%2B+Systems+Design" alt="Typing SVG" />
 </p>
 
-
+<p align="center">
   <a href="https://www.linkedin.com/in/zubair-rafi-99869532b"><img src="https://img.shields.io/badge/LinkedIn-60241E?style=for-the-badge&" alt="LinkedIn"/></a>
   <a href="mailto:zubairrafi56@gmail.com"><img src="https://img.shields.io/badge/Email-E77B49?style=for-the-badge&" alt="Email"/></a>
   <a href="https://portfolio-zeta-nine-45.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-60241E?style=for-the-badge&" alt="Portfolio"/></a>
