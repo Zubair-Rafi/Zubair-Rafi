@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=1&pause=999999&color=321E48&center=true&vCenter=true&width=300&height=50&lines=EXPERIENCE"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=1&pause=999999&color=D90000&center=true&vCenter=true&width=300&height=50&lines=EXPERIENCE"/>
 </p>
 
 <table align="center">
@@ -51,7 +51,7 @@
 <br>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=1&pause=999999&color=321E48&center=true&vCenter=true&width=300&height=50&lines=TECH+STACK"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=1&pause=999999&color=D90000&center=true&vCenter=true&width=300&height=50&lines=TECH+STACK"/>
 </p>
 
 <p align="center">
@@ -75,12 +75,12 @@
 <br>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=1&pause=999999&color=321E48&center=true&vCenter=true&width=300&height=50&lines=GITHUB STATS"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=1&pause=999999&color=D90000&center=true&vCenter=true&width=300&height=50&lines=GITHUB STATS"/>
 </p>
 
 <p align="center">
  
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Zubair-Rafi&background=0D1117&border=321E48&stroke=FFB900&ring=FFB900&fire=D90000&currStreakLabel=D90000&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=E4B028&dates=8b949e" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Zubair-Rafi&background=0D1117&border=D90000&stroke=FFB900&ring=FFB900&fire=D90000&currStreakLabel=D90000&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=E4B028&dates=8b949e" height="165"/>
 </p>
 
 <br>
