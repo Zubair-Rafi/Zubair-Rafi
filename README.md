@@ -1,46 +1,95 @@
-<h1 align="center">Hi, I'm Zubair Rafi</h1>
-<h3 align="center">Python Developer at BetaSync | Computer Science Student at UET</h3>
-
----
-
-## About Me
-- Computer Science student at UET  
-- Focused on Python development, AI Engineering and problem solving  
-- Interested in software development, system design and backend engineering  
-- Building practical systems and academic projects to strengthen core concepts  
-
----
-
-## Tech Stack
-- Languages: Python, C++, C#, SQL  
-- Core Concepts: Object-Oriented Programming, Data Structures, Algorithms, Artificial Intelligence  
-- Architecture: 3-Tier Architecture, MVVM  
-- Databases: MySQL, SQL Server  
-- Tools: Git, Visual Studio, VS Code , Swagger , Redis 
-
----
-
-## GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Zubair-Rafi&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Zubair-Rafi&theme=tokyonight" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=60&duration=4000&pause=1000&color=321E48&center=true&vCenter=true&width=900&height=120&lines=ZUBAIR+RAFI" />
 </p>
 
----
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=50&duration=2000&pause=1200&color=FF71CE&center=true&vCenter=true&width=1400&height=70&lines=Python+Developer+%40+BetaSync;CS+Undergrad+%40+UET+Lahore;Exploring+AI+Engineering;Backend+%2B+Systems+Design" alt="Typing SVG" />
+</p>
 
-## Current Focus
-- Improving Python development skills  
-- Strengthening problem solving and algorithms  
-- Exploring backend development and scalable systems
-- Exploring AI Engineering  
 
----
+  <a href="https://www.linkedin.com/in/zubair-rafi-99869532b"><img src="https://img.shields.io/badge/LinkedIn-60241E?style=for-the-badge&" alt="LinkedIn"/></a>
+  <a href="mailto:zubairrafi56@gmail.com"><img src="https://img.shields.io/badge/Email-E77B49?style=for-the-badge&" alt="Email"/></a>
+  <a href="https://portfolio-zeta-nine-45.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-60241E?style=for-the-badge&" alt="Portfolio"/></a>
+</p>
 
-## Contact
-- LinkedIn: www.linkedin.com/in/zubair-rafi-99869532b
-- Email: zubairrafi56@gmail.com 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=1&pause=999999&color=321E48&center=true&vCenter=true&width=300&height=50&lines=EXPERIENCE"/>
+</p>
 
----
+<table align="center">
+  <tr>
+    <td width="70">
+      <img src="https://betasyncllc.com/logo.png" width="46" />
+    </td>
+    <td>
+      <b>Software Developer</b> · BetaSync<br/>
+      <sub>Backend & Python development</sub>
+    </td>
+  </tr>
 
-## Note
-Open to learning, collaboration and building meaningful projects.
+  <tr>
+    <td width="70">
+      <img src="https://conferences.uet.edu.pk/iceest/2022/wp-content/uploads/2022/06/9525_1_30509.png" width="46" />
+    </td>
+    <td>
+      <b>Teaching Assistant · CS Student</b> · UET Lahore<br/>
+      <sub>CGPA ~3.885</sub>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="70">
+      <img src="https://skillicons.dev/icons?i=aws" width="46" />
+    </td>
+    <td>
+      <b>Co-Director of Finance</b> · AWS Cloud Club UET
+    </td>
+  </tr>
+</table>
+
+
+<br>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=1&pause=999999&color=321E48&center=true&vCenter=true&width=300&height=50&lines=TECH+STACK"/>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,cpp,cs,mysql,git,github,vscode,visualstudio,redis&theme=dark" alt="Skills"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL_Server-65DCD5?style=for-the-badge&logo=microsoftsqlserver&logoColor=65DCD5" alt="SQL Server"/>
+  <img src="https://img.shields.io/badge/Swagger-2E4540?style=for-the-badge&" alt="Swagger"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/OOP-60241E?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Data_Structures-95271D?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Algorithms-B34A44?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-E77B49?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/3--Tier_Architecture-60241E?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/MVVM-95271D?style=for-the-badge"/>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=1&pause=999999&color=321E48&center=true&vCenter=true&width=300&height=50&lines=GITHUB STATS"/>
+</p>
+
+<p align="center">
+ 
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Zubair-Rafi&background=0D1117&border=321E48&stroke=FFB900&ring=FFB900&fire=D90000&currStreakLabel=D90000&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=E4B028&dates=8b949e" height="165"/>
+</p>
+
+<br>
+
+## Currently
+
+- Software Developer @ BetaSync -Python backend work
+- Teaching Assistant @ UET Lahore
+- Co-Director of Finance @ AWS Cloud Club
+- Sharpening DSA, algorithms and competitive programming
+- Exploring AI/ML engineering alongside backend
+
