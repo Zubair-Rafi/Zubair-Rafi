@@ -59,8 +59,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SQL_Server-65DCD5?style=for-the-badge&logo=microsoftsqlserver&logoColor=65DCD5" alt="SQL Server"/>
-  <img src="https://img.shields.io/badge/Swagger-2E4540?style=for-the-badge&" alt="Swagger"/>
+  <img src="https://img.shields.io/badge/SQL_Server-60241E?style=for-the-badge" alt="SQL Server"/>
+  <img src="https://img.shields.io/badge/Swagger-B34A44?style=for-the-badge&" alt="Swagger"/>
 </p>
 
 <p align="center">
@@ -79,7 +79,7 @@
 </p>
 <p align="center">
  
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Zubair-Rafi&background=0D1117&border=E77B49&stroke=FFB900&ring=FFB900&fire=E77B49&currStreakLabel=E77B49&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=E4B028&dates=8b949e" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Zubair-Rafi&background=0D1117&border=D90000&stroke=FFB900&ring=FFB900&fire=D90000&currStreakLabel=E77B49&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=E4B028&dates=8b949e" height="165"/>
 </p>
 
 <br>
