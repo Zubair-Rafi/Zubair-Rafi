@@ -16,29 +16,36 @@
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=1&pause=999999&color=E77B49&center=true&vCenter=true&width=300&height=50&lines=EXPERIENCE"/>
 </p>
 
-<p align="center">
-<svg width="700" height="300" viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg">
-  <rect x="1" y="1" width="698" height="298" rx="16" ry="16"
-        fill="#0D1117" stroke="#E77B49" stroke-width="2"/>
+<table align="center">
+  <tr>
+    <td width="70">
+      <img src="https://betasyncllc.com/logo.png" width="46" />
+    </td>
+    <td>
+      <b>Software Developer</b> · BetaSync<br/>
+      <sub>Backend & Python development</sub>
+    </td>
+  </tr>
 
-  <!-- Row 1 -->
-  <image href="https://betasyncllc.com/logo.png" x="30" y="22" width="55" height="55"/>
-  <text x="350" y="42" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="17" font-weight="bold">SOFTWARE DEVELOPER · BetaSync</text>
-  <text x="350" y="64" text-anchor="middle" fill="#9aa4af" font-family="monospace" font-size="13">Backend &amp; Python development</text>
-  <line x1="30" y1="100" x2="670" y2="100" stroke="#30363d" stroke-width="1"/>
+  <tr>
+    <td width="70">
+      <img src="https://conferences.uet.edu.pk/iceest/2022/wp-content/uploads/2022/06/9525_1_30509.png" width="46" />
+    </td>
+    <td>
+      <b>Teaching Assistant · CS Student</b> · UET Lahore<br/>
+      <sub>CGPA ~3.885</sub>
+    </td>
+  </tr>
 
-  <!-- Row 2 -->
-  <image href="https://conferences.uet.edu.pk/iceest/2022/wp-content/uploads/2022/06/9525_1_30509.png" x="30" y="122" width="55" height="55"/>
-  <text x="350" y="142" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="17" font-weight="bold">TEACHING ASSISTANT · CS STUDENT</text>
-  <text x="350" y="164" text-anchor="middle" fill="#9aa4af" font-family="monospace" font-size="13">UET Lahore · CGPA ~3.885</text>
-  <line x1="30" y1="200" x2="670" y2="200" stroke="#30363d" stroke-width="1"/>
-
-  <!-- Row 3 -->
-  <image href="https://skillicons.dev/icons?i=aws" x="30" y="222" width="55" height="55"/>
-  <text x="350" y="242" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="17" font-weight="bold">CO-DIRECTOR OF FINANCE</text>
-  <text x="350" y="264" text-anchor="middle" fill="#9aa4af" font-family="monospace" font-size="13">AWS Cloud Club UET</text>
-</svg>
-</p>
+  <tr>
+    <td width="70">
+      <img src="https://skillicons.dev/icons?i=aws" width="46" />
+    </td>
+    <td>
+      <b>Co-Director of Finance</b> · AWS Cloud Club UET
+    </td>
+  </tr>
+</table>
 
 
 <br>
@@ -76,7 +83,6 @@
 </p>
 
 <br>
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=1&pause=999999&color=E77B49&center=true&vCenter=true&width=300&height=50&lines=CURRENTLY"/>
 </p>
