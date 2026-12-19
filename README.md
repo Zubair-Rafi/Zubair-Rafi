@@ -33,7 +33,7 @@
     </td>
     <td>
       <b>Teaching Assistant · CS Student</b> · UET Lahore<br/>
-      <sub>CGPA ~3.885</sub>
+      <sub>CGPA ~3.90 </sub>
     </td>
   </tr>
 
